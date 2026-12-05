@@ -80,6 +80,52 @@ That is where Behemoth evolved from a **Ghidra Type Archive Builder** into a com
 
 
 ---
+
+
+
+#### ***🎥 Behemoth in Action***
+
+The following demonstrations showcase Behemoth's capabilities, from building UEFI knowledge directly from EDK2 source to automatically identifying security-relevant behavior in real-world UEFI binaries.
+
+- ***🔎 Automated UEFI Vulnerability Hunting***
+
+<p align="center">
+    <img src="Cybersecurity Conferences/2026 Hardwear NL/Presentation/Demos/Behemoth_LinkedIn.gif" width="100%">
+</p>
+
+- ***🛠️ Building the Platform and Analyzing UEFI Binaries***
+
+<p align="center">
+    <img src="Cybersecurity Conferences/2026 Hardwear NL/Presentation/Demos/RAW_Build_Platform_Analysis_CVE_2025_3052.gif" width="100%">
+</p>
+
+- ***🏹 Hunting Previously Disclosed UEFI Vulnerabilities***
+
+<p align="center">
+    <img src="Cybersecurity Conferences/2026 Hardwear NL/Presentation/Demos/RAW_Platform_Part1_CVE_2026_25250_CVE_2025_3052_CVE_2022_34301.gif" width="100%">
+</p>
+
+- ***🔬 Vulnerability Research and Discovery***
+
+<p align="center">
+    <img src="Cybersecurity Conferences/2026 Hardwear NL/Presentation/Demos/RAW_Platform_Part2_CVE_2026_79298_CVE_202.gif" width="100%">
+</p>
+
+- ***🧠 Dynamic Analysis and UEFI Debugging***
+
+<p align="center">
+    <img src="Cybersecurity Conferences/2026 Hardwear NL/Presentation/Demos/RAW_Debugging_VUACE.gif" width="100%">
+</p>
+
+- ***📂 Exploring the Behemoth Repository***
+
+<p align="center">
+    <img src="Cybersecurity Conferences/2026 Hardwear NL/Presentation/Demos/RAW_Platform_Repository.gif" width="100%">
+</p>
+
+
+
+---
 ---
 ---
 

@@ -1,0 +1,13 @@
+Get-ChildItem -Filter *.mp4 | ForEach-Object {
+    $video = $_.FullName
+    $palette = "$($_.BaseName)_palette.png"
+    $gif = "$($_.BaseName).gif"
+
+    ffmpeg -y -i "$video" -vf "fps=15,scale=1280:-1:flags=lanczos,palettegen" "$palette"
+
+    ffmpeg -y -i "$video" -i "$palette" -lavfi "fps=15,scale=1280:-1:flags=lanczos[x];[x][1:v]paletteuse" -loop 0 "$gif"
+
+    if ($LASTEXITCODE -eq 0) {
+        Remove-Item "$palette"
+    }
+}
